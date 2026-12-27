@@ -4,14 +4,10 @@ const contactForm = document.getElementById("contactForm");
 
 const formMessage = document.getElementById("formMessage");
 
-contactForm.addEventListener("submit", function(event) {
+contactForm.addEventListener("submit", function(e) {
+    e.preventDefault();
 
-    event.preventDefault();
-
-    formMessage.innerText = "Thank you! Your message has been received.";
-
-    contactForm.reset();
-
+    formMessage.textContent = "Thank you! Your message has been received.";
 });
 
 // 1. TYPING ANIMATION
