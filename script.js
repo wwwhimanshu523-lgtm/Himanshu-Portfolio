@@ -5,9 +5,9 @@ const contactForm = document.getElementById("contactForm");
 const formMessage = document.getElementById("formMessage");
 
 contactForm.addEventListener("submit", function(e) {
-    e.preventDefault();
 
-    formMessage.textContent = "Thank you! Your message has been received.";
+    formMessage.textContent = "Sending your message...";
+
 });
 
 // 1. TYPING ANIMATION
