@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://wwwhimanshu523-lgtm.github.io/Himanshu-Portfolio/sitemap.xml
